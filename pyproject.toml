@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "btw-boson-diagonals"
+version = "0.1.0"
+description = "Check Bose-Hubbard interaction energies on open paths"
+authors = [{name = "Nick Oak"}]
+readme = "README.md"
+requires-python = ">=3.12"
+license = "PolyForm-Noncommercial-1.0.0"
+license-files = ["LICENSE", "NOTICE"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["boson_diagonals"]

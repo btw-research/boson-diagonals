@@ -1,0 +1,5 @@
+include AGENTS.md APPLICATIONS.md CITATION.cff LICENSE NOTICE
+recursive-include examples *.py
+recursive-include experiments *.py *.txt
+recursive-include tests *.py
+recursive-include evidence *.md *.csv

@@ -1,0 +1,59 @@
+Boson Diagonals
+Copyright 2027 Nick Oak
+
+Software
+
+The original software, including examples, experiments,
+tests and code snippets in the documentation, is source-available under
+the PolyForm Noncommercial License 1.0.0. See LICENSE for the full terms.
+
+Permitted purposes include any noncommercial purpose and use by any
+charitable organization, educational institution, public research
+organization, public safety or health organization, environmental
+protection organization, or government institution, regardless of the
+source of funding or obligations resulting from the funding.
+
+When distributing the software, pass on the terms or their URL and any
+Required Notice lines supplied by the licensor. The patent license covers
+claims the licensor can license or becomes able to license that you would
+infringe by using the software. The Patent Defense clause applies.
+
+For separate commercial software terms, open a non-confidential request
+at https://github.com/btw-research/boson-diagonals/issues. The issue
+is public. Keep private information out of it.
+
+Writing and measurements
+
+The original prose and the original measurements in the CSV files under evidence/
+are available under Creative Commons Attribution 4.0 International
+(CC BY 4.0). Sharing and adaptation, including commercial use, require
+credit to Nick Oak, retaining the supplied attribution and license
+information, linking to the source and license and indicating changes.
+Code snippets remain under the software terms above.
+
+Source  https://github.com/btw-research/boson-diagonals
+Terms   https://creativecommons.org/licenses/by/4.0/
+
+Prior work and dependencies
+
+NetKet and its contributors developed the operators called by the
+optional comparison. See https://www.netket.org/ and the implementation
+at https://github.com/netket/netket/tree/bb87955dc9f10238b1efc38bc49395788a024491
+for the authors, source and Apache License 2.0. Prior work includes
+the JAX implementation by Z-Denis, the precision change by vigsterkr
+and the default operator change by PhilipVinc. See evidence/README.md
+for links and the scope of these changes.
+
+Python's standard library suffices for the checker. The comparison
+uses separately installed NetKet, JAX, Numba, NumPy and their dependencies.
+No dependency code or modified NetKet files are distributed in this
+repository. Retain the applicable licenses and notices if you redistribute
+dependencies. The occupation numbers here are synthetic.
+
+These grants cover only rights held by the licensor. Prior grants
+and third-party terms remain in effect.
+
+Authorship
+
+Nick Oak is the author. OpenAI Codex assisted with research,
+implementation, testing and writing. No claim of priority or peer review.

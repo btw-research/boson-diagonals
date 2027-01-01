@@ -1,0 +1,17 @@
+sites,particles,n_max,term,U,V,input_dtype,index_dtype,rows,atol,risk_rows,jax_disagreements,numba_disagreements,risk_jax_mismatches,sample_state,sample_risk,sample_exact,sample_jax,sample_numba
+2,11,12,onsite,4,0,float64,int8,1,1e-05,0,0,0,0,11 0,0,220,220.0,220.0
+2,12,12,onsite,4,0,float64,int8,1,1e-05,1,1,0,0,12 0,1,264,-248.0,264.0
+2,12,127,onsite,4,0,float64,int16,1,1e-05,0,0,0,0,12 0,0,264,264.0,264.0
+2,22,23,nearest_neighbor,0,1,float64,int8,1,1e-05,0,0,0,0,11 11,0,121,121.0,121.0
+2,23,23,nearest_neighbor,0,1,float64,int8,1,1e-05,1,1,0,0,11 12,1,132,-124.0,132.0
+2,23,127,nearest_neighbor,0,1,float64,int16,1,1e-05,0,0,0,0,11 12,0,132,132.0,132.0
+2,181,182,onsite,2,0,float64,int16,1,1e-05,0,0,0,0,181 0,0,32580,32580.0,32580.0
+2,182,182,onsite,2,0,float64,int16,1,1e-05,1,1,0,0,182 0,1,32942,-32594.0,32942.0
+3,27,11,onsite,2,0,int32,int8,28,1e-05,0,0,0,0,9 9 9,0,216,216.0,216.0
+3,27,11,nearest_neighbor,0,1,int32,int8,28,1e-05,0,0,0,0,9 9 9,0,162,162.0,162.0
+3,23,12,onsite,2,0,int32,int8,102,1e-05,36,36,0,0,11 12 0,1,242,-14.0,242.0
+3,23,12,nearest_neighbor,0,1,int32,int8,102,1e-05,4,4,0,0,11 12 0,1,132,-124.0,132.0
+3,24,12,onsite,2,0,int32,int8,91,1e-05,36,36,0,0,12 12 0,1,264,-248.0,264.0
+3,24,12,nearest_neighbor,0,1,int32,int8,91,1e-05,6,6,0,0,12 12 0,1,144,-112.0,144.0
+3,24,127,onsite,2,0,int32,int16,325,1e-05,0,0,0,0,12 12 0,0,264,264.0,264.0
+3,24,127,nearest_neighbor,0,1,int32,int16,325,1e-05,0,0,0,0,12 12 0,0,144,144.0,144.0
